@@ -1,5 +1,5 @@
 import DiffMatchPatch from 'diff-match-patch';
-import shortid from 'shortid';
+import {nanoid} from 'nanoid';
 import _ from 'lodash';
 import {isMediaType} from 'core/helpers/item';
 
@@ -160,7 +160,7 @@ class LinkFunction {
 
         _.map(tags, (tag) => {
             if (!mapWords[tag]) {
-                mapWords[tag] = shortid.generate();
+                mapWords[tag] = nanoid();
             }
         });
 
