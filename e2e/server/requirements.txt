@@ -105,13 +105,13 @@ cryptography==50.0.0
     #   jwcrypto
 dnspython==2.9.2
     # via pymongo
-draftjs-exporter==5.1.0
+draftjs-exporter==7.3.2
     # via superdesk-core
 elasticsearch==7.17.12
     # via
     #   eve-elastic
     #   superdesk-core
-eve @ git+https://github.com/superdesk/eve@1cc21d9f831479642abd6d060c836b01ff8f0472
+eve @ git+https://github.com/superdesk/eve@3a995df1dae5e950fab7f5151657d5f0af458355
     # via superdesk-core
 eve-elastic @ git+https://github.com/superdesk/eve-elastic@8d1c3c4818a39f3e35037fc4ca723041285da80f
     # via superdesk-core
@@ -296,7 +296,7 @@ six==1.17.0
     #   flask-oidc-ex
     #   oauth2client
     #   python-dateutil
-superdesk-core @ git+https://github.com/superdesk/superdesk-core.git@a30c4d676c965972da2eaf20fe9e20547b2f9dd3#egg=superdesk-core
+superdesk-core @ git+https://github.com/superdesk/superdesk-core.git@f5c0ecedad56fb45b10b604cf330d21330ef1551#egg=superdesk-core
     # via -r requirements.in
 types-python-dateutil==2.9.0.20250822
     # via arrow
@@ -304,7 +304,6 @@ types-pytz==2025.2.0.20250809
     # via quart-babel
 typing-extensions==4.15.0
     # via
-    #   aiosignal
     #   jwcrypto
     #   pydantic
     #   pydantic-core
